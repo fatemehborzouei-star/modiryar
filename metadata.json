@@ -1,0 +1,6 @@
+{
+  "name": "مدیریار — دستیار هوشمند منابع انسانی",
+  "description": "پلتفرم هوشمند تحلیل داده، ارزیابی عملکرد ۳۶۰ درجه و گزارش‌گیری ساختاریافته منابع انسانی در چهار سطح سازمانی، دپارتمانی، تیمی و فردی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
