@@ -1,0 +1,994 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نمونه گزارش‌های مدیریار — قدرت تحلیل مدیریار را در گزارش‌های واقعی ببینید</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d207e6a8f53d72b7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'blue-gray-primary': '#47758D',
+        'petrol-blue': '#31566D',
+        'soft-accent': '#A9C3D0',
+        'navy-deep': '#31566D',
+        'navy-elevated': '#47758D',
+        'royal-blue': '#47758D',
+        'cyan-accent': '#47758D',
+        'gold-accent': '#A9C3D0',
+        'success': '#31566D',
+        'warning': '#8A6D3B',
+        'light-primary': '#47758D',
+        'light-on-primary': '#F5F7F8',
+        'light-primary-container': '#47758D',
+        'light-on-primary-container': '#F5F7F8',
+        'light-secondary': '#31566D',
+        'light-on-secondary': '#F5F7F8',
+        'light-secondary-container': '#A9C3D0',
+        'light-on-secondary-container': '#293B49',
+        'light-tertiary': '#31566D',
+        'light-on-tertiary': '#F5F7F8',
+        'light-tertiary-container': '#E2E9ED',
+        'light-on-tertiary-container': '#293B49',
+        'light-error': '#9E3B3B',
+        'light-on-error': '#F5F7F8',
+        'light-error-container': '#F2E2E2',
+        'light-on-error-container': '#6B2222',
+        'light-background': '#E9EEF2',
+        'light-on-background': '#293B49',
+        'light-surface': '#E9EEF2',
+        'light-surface-dim': '#D3DDE3',
+        'light-surface-bright': '#F5F7F8',
+        'light-surface-container-lowest': '#F5F7F8',
+        'light-surface-container-low': '#E2E9ED',
+        'light-surface-container': '#D3DDE3',
+        'light-surface-container-high': '#C7D4DC',
+        'light-surface-container-highest': '#A9C3D0',
+        'light-on-surface': '#293B49',
+        'light-surface-variant': '#D3DDE3',
+        'light-on-surface-variant': '#4E606D',
+        'light-outline': '#657784',
+        'light-outline-variant': '#D3DDE3',
+        'light-inverse-surface': '#31566D',
+        'light-inverse-on-surface': '#E9EEF2',
+        'light-inverse-primary': '#A9C3D0',
+        'dark-primary': '#A9C3D0',
+        'dark-on-primary': '#293B49',
+        'dark-primary-container': '#47758D',
+        'dark-on-primary-container': '#F5F7F8',
+        'dark-secondary': '#A9C3D0',
+        'dark-on-secondary': '#293B49',
+        'dark-secondary-container': '#31566D',
+        'dark-on-secondary-container': '#E9EEF2',
+        'dark-tertiary': '#A9C3D0',
+        'dark-on-tertiary': '#293B49',
+        'dark-tertiary-container': '#31566D',
+        'dark-on-tertiary-container': '#E9EEF2',
+        'dark-error': '#E8B4B4',
+        'dark-on-error': '#4A1818',
+        'dark-error-container': '#6B2222',
+        'dark-on-error-container': '#F2E2E2',
+        'dark-background': '#293B49',
+        'dark-on-background': '#E9EEF2',
+        'dark-surface': '#31566D',
+        'dark-surface-dim': '#293B49',
+        'dark-surface-bright': '#47758D',
+        'dark-surface-container-lowest': '#293B49',
+        'dark-surface-container-low': '#31566D',
+        'dark-surface-container': '#3B627A',
+        'dark-surface-container-high': '#47758D',
+        'dark-surface-container-highest': '#54829A',
+        'dark-on-surface': '#F5F7F8',
+        'dark-surface-variant': '#47758D',
+        'dark-on-surface-variant': '#F0F4F6',
+        'dark-outline': '#A9C3D0',
+        'dark-outline-variant': '#657784',
+        'dark-inverse-surface': '#E9EEF2',
+        'dark-inverse-on-surface': '#293B49',
+        'dark-inverse-primary': '#47758D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '64px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '50px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .saas-page-bg {
+      background:
+        radial-gradient(ellipse 80% 50% at 15% 10%, rgba(169, 195, 208, 0.28) 0%, transparent 60%),
+        radial-gradient(ellipse 70% 45% at 85% 40%, rgba(71, 117, 141, 0.10) 0%, transparent 55%),
+        linear-gradient(180deg, #E2E9ED 0%, #E9EEF2 35%, #E3EAEF 70%, #E9EEF2 100%);
+    }
+    .saas-hero-bg {
+      background:
+        radial-gradient(circle at 82% 18%, rgba(245, 247, 248, 0.65) 0%, transparent 50%),
+        radial-gradient(circle at 12% 85%, rgba(169, 195, 208, 0.25) 0%, transparent 48%),
+        linear-gradient(155deg, #E4ECF0 0%, #EBF0F4 55%, #F2F5F7 100%);
+    }
+    .saas-section-base {
+      background:
+        radial-gradient(ellipse 65% 55% at 90% 25%, rgba(169, 195, 208, 0.22) 0%, transparent 60%),
+        radial-gradient(ellipse 55% 45% at 10% 80%, rgba(71, 117, 141, 0.08) 0%, transparent 55%),
+        linear-gradient(180deg, rgba(245, 247, 248, 0.5) 0%, rgba(233, 238, 242, 0.85) 100%);
+    }
+    .saas-section-alt {
+      background:
+        radial-gradient(ellipse 70% 60% at 18% 20%, rgba(169, 195, 208, 0.32) 0%, transparent 58%),
+        radial-gradient(ellipse 60% 50% at 82% 85%, rgba(71, 117, 141, 0.12) 0%, transparent 55%),
+        linear-gradient(165deg, #DFE7EC 0%, #E7EDF1 50%, #DDE6EB 100%);
+    }
+    .saas-cta-gradient {
+      background:
+        radial-gradient(circle at 15% 20%, rgba(169, 195, 208, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 88% 85%, rgba(41, 59, 73, 0.28) 0%, transparent 50%),
+        linear-gradient(135deg, #426D84 0%, #396177 52%, #2F5369 100%);
+    }
+    .saas-footer-gradient {
+      background:
+        radial-gradient(ellipse 60% 80% at 15% 0%, rgba(71, 117, 141, 0.22) 0%, transparent 60%),
+        linear-gradient(180deg, #31566D 0%, #2A4B5F 100%);
+    }
+    .saas-soft-shadow {
+      box-shadow: 0 10px 30px -10px rgba(49, 86, 109, 0.10), 0 2px 8px -2px rgba(41, 59, 73, 0.04);
+    }
+    .saas-elevated-shadow {
+      box-shadow: 0 18px 42px -14px rgba(49, 86, 109, 0.16), 0 4px 12px -2px rgba(41, 59, 73, 0.05);
+    }
+  </style>
+</head>
+<body class="saas-page-bg text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest/85 backdrop-blur-md border-b border-light-outline-variant/80 saas-soft-shadow">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../home/Home.html" class="flex items-center gap-gutter-sm shrink-0">
+          <div class="w-10 h-10 rounded-md bg-blue-gray-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bar_chart_4_bars</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface font-semibold leading-tight">مدیریار</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">هوش مصنوعی منابع انسانی</span>
+          </div>
+        </a>
+
+        <nav aria-label="ناوبری اصلی" class="hidden xl:flex items-center gap-gutter-md">
+          <a href="../home/Home.html" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface px-2 py-1.5 transition-colors duration-state-change">صفحه اصلی</a>
+          <a href="../product-intro/ProductIntro.html" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface px-2 py-1.5 transition-colors duration-state-change">معرفی سامانه</a>
+          <a href="#reports-library" data-design-text-token="label-md" class="font-label text-label-md text-petrol-blue px-2.5 py-1.5 rounded-sm bg-light-surface-container-low">نمونه گزارش‌ها</a>
+          <a href="#custom-report-cta" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface px-2 py-1.5 transition-colors duration-state-change">گزارش اختصاصی</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button type="button" data-open-custom-modal="گزارش اختصاصی سازمانی" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden sm:inline-flex items-center justify-center gap-gutter-xs px-4 py-2.5 rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change cursor-pointer">
+            <span data-design-text-token="label-md" class="font-label text-label-md">درخواست گزارش اختصاصی</span>
+          </button>
+          <a href="#reports-library" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-3 sm:px-4 py-2 sm:py-2.5 rounded-md bg-blue-gray-primary text-light-on-primary hover:bg-petrol-blue transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">نمونه گزارش‌ها</span>
+          </a>
+          <button id="mobile-menu-toggle" type="button" aria-label="باز کردن منو" aria-expanded="false" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="xl:hidden inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" hidden class="xl:hidden bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-md">
+        <nav aria-label="منوی موبایل" class="grid grid-cols-2 gap-gutter-sm">
+          <a href="../home/Home.html" class="px-3 py-2 rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">صفحه اصلی</a>
+          <a href="../product-intro/ProductIntro.html" class="px-3 py-2 rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">معرفی سامانه</a>
+          <a href="#reports-library" class="px-3 py-2 rounded-sm bg-light-surface-container-low text-petrol-blue font-label text-label-md">نمونه گزارش‌ها</a>
+          <a href="#custom-report-cta" class="px-3 py-2 rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">گزارش اختصاصی</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="relative overflow-hidden saas-hero-bg text-light-on-surface py-section-sm lg:py-section-lg border-b border-light-outline-variant/70">
+        <div aria-hidden="true" class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-soft-accent/25 blur-3xl"></div>
+        <div aria-hidden="true" class="pointer-events-none absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-blue-gray-primary/15 blur-3xl"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <div class="inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant saas-soft-shadow">
+              <span class="material-symbols-outlined text-[18px] text-petrol-blue" aria-hidden="true">article</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-petrol-blue">کتابخانه خروجی‌های واقعی سامانه مدیریار</span>
+            </div>
+
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface font-bold text-balance leading-tight">
+              قدرت تحلیل مدیریار را در گزارش‌های واقعی ببینید.
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              هر گزارش در مدیریار ترکیبی از خلاصه مدیریتی ساختاریافته (قالب Word) و نمودارهای تحلیلی داشبورد است تا تصمیم‌گیری مدیران منابع انسانی و هیئت‌مدیره بدون ابهام انجام شود.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-1">
+              <button type="button" data-open-full-sample="org" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-blue-gray-primary text-light-on-primary hover:bg-petrol-blue transition-colors font-label text-label-lg saas-soft-shadow cursor-pointer">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+                <span>مشاهده نمونه کامل گزارش</span>
+              </button>
+              <button type="button" data-open-custom-modal="گزارش اختصاصی سازمانی" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors font-label text-label-lg cursor-pointer">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit_document</span>
+                <span>درخواست گزارش اختصاصی</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Executive Document + Dashboard Layered Preview -->
+          <div class="lg:col-span-6">
+            <div class="rounded-2xl bg-light-surface-container-lowest p-gutter-md border border-light-outline-variant saas-elevated-shadow flex flex-col gap-3">
+              <!-- Mock Word Executive Header -->
+              <div class="rounded-xl bg-light-surface p-gutter-md border border-light-outline-variant/80 flex flex-col gap-2">
+                <div class="flex items-center justify-between border-b border-light-outline-variant/60 pb-2">
+                  <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-[20px] text-petrol-blue" aria-hidden="true">description</span>
+                    <span class="font-title text-title-md font-semibold text-light-on-surface">سند خلاصه مدیریتی — دوره ۱۲ ماهه</span>
+                  </div>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">DOC-1405-ORG</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">
+                  «در بازه ۱۲ ماهه، میانگین نمره عملکرد کل سازمان ۷۵.۰ از ۱۰۰ ثبت شده و ۶۵ نفر در وضعیت آماده ترفیع قرار دارند. دپارتمان فروش با امتیاز ۷۶.۸ در رتبه اول است.»
+                </p>
+              </div>
+
+              <!-- Embedded Dashboard Visual -->
+              <button type="button" data-lightbox-src="../../uploads/screenshot-2026-12-24-at-00-28-27-170d3b.png" data-lightbox-title="پیش‌نمایش گزارش جامع عملکرد سازمان" class="group relative block w-full overflow-hidden rounded-xl border border-light-outline-variant/70 cursor-pointer">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBeKF_4toZMRF9u9lUFYZ8fGdnPaptO0poIYzfRuHR5igfGOl_Y2ymWPEh-oKun0avr9pZAnqJTj8T8yUY_J5vBBrJTCVvfMRn-EGxoP8MQy1IVFr1H2tIUqTlXMQdv_xuLjzosfYZn7YSI5AO0_JLE1XjvjP9bo1bsjxUl9A4LAGoPgT8fA9LZEVeeC5HsD4zUerCQrVoSjdyZtKif1ZFiOSoUyxIBNFBnyERINNyG2fYxUBPSJhmFw5A" alt="نمونه گزارش جامع عملکرد سازمان در سامانه مدیریار" class="w-full h-auto object-cover rounded-xl transition-transform duration-300 group-hover:scale-[1.01]" data-stitch-original-src="b1c415c53d84531c===../../uploads/screenshot-2026-12-24-at-00-28-27-170d3b.png">
+                <span class="absolute bottom-3 left-3 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-dark-background text-dark-on-surface font-label text-label-sm">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">zoom_in</span>
+                  <span>بزرگ‌نمایی سند</span>
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Category Filter & Reports Library -->
+      <section id="reports-library" class="saas-section-base py-section-sm lg:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xl">
+
+          <!-- Filter Header & Category Pills -->
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div class="flex flex-col gap-1">
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-md lg:text-headline-lg text-light-on-surface font-bold">
+                  دسته‌بندی نمونه گزارش‌های مدیریتی
+                </h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  نوع گزارش مورد نیاز خود را انتخاب کنید تا پیش‌نمایش سند، شاخص‌های کلیدی و نمونه کامل آن را بررسی نمایید.
+                </p>
+              </div>
+              <span id="visible-count" class="self-start sm:self-auto px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-petrol-blue tabular-nums">
+                نمایش ۸ گزارش
+              </span>
+            </div>
+
+            <!-- 8 Category Filters -->
+            <div role="tablist" aria-label="فیلتر دسته‌بندی گزارش‌ها" class="flex flex-wrap items-center gap-2">
+              <button type="button" data-filter="all" class="filter-btn px-3.5 py-2 rounded-lg bg-petrol-blue text-light-on-primary font-label text-label-md cursor-pointer">همه گزارش‌ها</button>
+              <button type="button" data-filter="org" class="filter-btn px-3.5 py-2 rounded-lg bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors cursor-pointer">گزارش جامع عملکرد سازمان</button>
+              <button type="button" data-filter="dept" class="filter-btn px-3.5 py-2 rounded-lg bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors cursor-pointer">گزارش تحلیلی دپارتمان</button>
+              <button type="button" data-filter="team" class="filter-btn px-3.5 py-2 rounded-lg bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors cursor-pointer">گزارش عملکرد تیم</button>
+              <button type="button" data-filter="indiv" class="filter-btn px-3.5 py-2 rounded-lg bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors cursor-pointer">گزارش ارزیابی فردی کارکنان</button>
+              <button type="button" data-filter="trend" class="filter-btn px-3.5 py-2 rounded-lg bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors cursor-pointer">گزارش روند شاخص‌های عملکرد</button>
+              <button type="button" data-filter="attendance" class="filter-btn px-3.5 py-2 rounded-lg bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors cursor-pointer">گزارش شاخص‌های حضور و غیاب</button>
+              <button type="button" data-filter="strengths" class="filter-btn px-3.5 py-2 rounded-lg bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors cursor-pointer">گزارش نقاط قوت و زمینه‌های بهبود</button>
+              <button type="button" data-filter="idp" class="filter-btn px-3.5 py-2 rounded-lg bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors cursor-pointer">گزارش پیشنهادهای توسعه فردی</button>
+            </div>
+          </div>
+
+          <!-- Report Cards Grid (2 Columns on Desktop for Executive Document Clarity) -->
+          <div id="reports-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+
+            <!-- 1. گزارش جامع عملکرد سازمان -->
+            <article data-report-card data-category="org" data-file-slot="sample-org-performance.docx" class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md lg:p-gutter-lg saas-elevated-shadow flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <!-- Executive Document Frame -->
+                <div class="rounded-xl bg-light-surface p-3 border border-light-outline-variant/80 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between text-label-sm font-label">
+                    <span class="px-2.5 py-1 rounded-sm bg-light-surface-container-low text-petrol-blue">گزارش جامع عملکرد سازمان</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant">Word + Dashboard</span>
+                  </div>
+                  <button type="button" data-lightbox-src="../../uploads/screenshot-2026-12-24-at-00-28-27-170d3b.png" data-lightbox-title="گزارش جامع عملکرد سازمان" class="group relative block w-full overflow-hidden rounded-lg border border-light-outline-variant/60 cursor-pointer">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBeKF_4toZMRF9u9lUFYZ8fGdnPaptO0poIYzfRuHR5igfGOl_Y2ymWPEh-oKun0avr9pZAnqJTj8T8yUY_J5vBBrJTCVvfMRn-EGxoP8MQy1IVFr1H2tIUqTlXMQdv_xuLjzosfYZn7YSI5AO0_JLE1XjvjP9bo1bsjxUl9A4LAGoPgT8fA9LZEVeeC5HsD4zUerCQrVoSjdyZtKif1ZFiOSoUyxIBNFBnyERINNyG2fYxUBPSJhmFw5A" alt="پیش‌نمایش گزارش جامع عملکرد سازمان" class="w-full h-56 object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]" data-stitch-original-src="b1c415c53d84531c===../../uploads/screenshot-2026-12-24-at-00-28-27-170d3b.png">
+                    <span class="absolute bottom-2 left-2 inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-dark-background text-dark-on-surface font-label text-label-sm">
+                      <span class="material-symbols-outlined text-[15px]" aria-hidden="true">zoom_in</span>
+                      <span>مشاهده تصویر بزرگ</span>
+                    </span>
+                  </button>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface font-semibold">گزارش جامع عملکرد سازمان</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    کاربرد: ارائه نمای ۳۶۰ درجه به مدیرعامل و هیئت‌مدیره از وضعیت کل نیروی انسانی، بهره‌وری و آمادگی ترفیع در سطح کلان.
+                  </p>
+                </div>
+
+                <!-- Key Metrics inside report -->
+                <div class="grid grid-cols-3 gap-2 rounded-xl bg-light-surface-container-low p-3 border border-light-outline-variant/70 tabular-nums">
+                  <div class="flex flex-col"><span class="font-label text-label-sm text-light-on-surface-variant">میانگین کل</span><span class="font-title text-title-md font-semibold text-petrol-blue">۷۵.۰ / ۱۰۰</span></div>
+                  <div class="flex flex-col border-r border-light-outline-variant/60 pr-2"><span class="font-label text-label-sm text-light-on-surface-variant">رضایت شغلی</span><span class="font-title text-title-md font-semibold text-light-on-surface">۷۳٪</span></div>
+                  <div class="flex flex-col border-r border-light-outline-variant/60 pr-2"><span class="font-label text-label-sm text-light-on-surface-variant">آماده ترفیع</span><span class="font-title text-title-md font-semibold text-success">۶۵ نفر</span></div>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-light-outline-variant/60">
+                <button type="button" data-open-full-sample="org" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-blue-gray-primary text-light-on-primary hover:bg-petrol-blue transition-colors font-label text-label-md cursor-pointer">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+                  <span>مشاهده نمونه کامل</span>
+                </button>
+                <button type="button" data-open-custom-modal="گزارش جامع عملکرد سازمان" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors font-label text-label-md cursor-pointer">
+                  <span>درخواست گزارش اختصاصی</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 2. گزارش تحلیلی دپارتمان -->
+            <article data-report-card data-category="dept" data-file-slot="sample-department-analysis.xlsx" class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md lg:p-gutter-lg saas-elevated-shadow flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="rounded-xl bg-light-surface p-3 border border-light-outline-variant/80 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between text-label-sm font-label">
+                    <span class="px-2.5 py-1 rounded-sm bg-light-surface-container-low text-petrol-blue">گزارش تحلیلی دپارتمان</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant">Excel Table + Word</span>
+                  </div>
+                  <button type="button" data-lightbox-src="../../uploads/screenshot-2026-12-24-at-00-31-09-239142.png" data-lightbox-title="گزارش تحلیلی دپارتمان" class="group relative block w-full overflow-hidden rounded-lg border border-light-outline-variant/60 cursor-pointer">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDmqRpLO-Nlq6-PMspr0ho6ysZm-Fr1SoLW41e1ocw4F9tCBXgjVzd56cYnUsy4Q5ZSmDskWLKS19F2Y_1jgvBbkB7JsV9mZsQ4LbU1pHEZT3Q_28sV1LPrByTrhzbRQpXCxcgCqaO23LDNnPBYA8q5rj8D37JHsBYYr7nZvgiPLh7g4Lu3iWb6yhVE-gKIL_735I0I6f01oBJeTZahc-0orbgAOUf_2lRRbOaR0lvQ2xnGF9XxOoijqlmJ" alt="پیش‌نمایش گزارش تحلیلی دپارتمان" class="w-full h-56 object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]" data-stitch-original-src="010f3366739bf272===../../uploads/screenshot-2026-12-24-at-00-31-09-239142.png">
+                    <span class="absolute bottom-2 left-2 inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-dark-background text-dark-on-surface font-label text-label-sm">
+                      <span class="material-symbols-outlined text-[15px]" aria-hidden="true">zoom_in</span>
+                      <span>مشاهده تصویر بزرگ</span>
+                    </span>
+                  </button>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface font-semibold">گزارش تحلیلی دپارتمان</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    کاربرد: رتبه‌بندی و مقایسه مستقیم ۸ واحد سازمان برای شناسایی دپارتمان‌های پیشرو و واحدهای نیازمند بازنگری منابع.
+                  </p>
+                </div>
+
+                <div class="grid grid-cols-3 gap-2 rounded-xl bg-light-surface-container-low p-3 border border-light-outline-variant/70 tabular-nums">
+                  <div class="flex flex-col"><span class="font-label text-label-sm text-light-on-surface-variant">رتبه اول (فروش)</span><span class="font-title text-title-md font-semibold text-success">۷۶.۸</span></div>
+                  <div class="flex flex-col border-r border-light-outline-variant/60 pr-2"><span class="font-label text-label-sm text-light-on-surface-variant">تعداد واحدها</span><span class="font-title text-title-md font-semibold text-petrol-blue">۸ دپارتمان</span></div>
+                  <div class="flex flex-col border-r border-light-outline-variant/60 pr-2"><span class="font-label text-label-sm text-light-on-surface-variant">رتبه هشتم (مالی)</span><span class="font-title text-title-md font-semibold text-light-error">۷۳.۱</span></div>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-light-outline-variant/60">
+                <button type="button" data-open-full-sample="dept" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-blue-gray-primary text-light-on-primary hover:bg-petrol-blue transition-colors font-label text-label-md cursor-pointer">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+                  <span>مشاهده نمونه کامل</span>
+                </button>
+                <button type="button" data-open-custom-modal="گزارش تحلیلی دپارتمان" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors font-label text-label-md cursor-pointer">
+                  <span>درخواست گزارش اختصاصی</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 3. گزارش عملکرد تیم -->
+            <article data-report-card data-category="team" data-file-slot="sample-team-performance.pdf" class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md lg:p-gutter-lg saas-elevated-shadow flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="rounded-xl bg-light-surface p-3 border border-light-outline-variant/80 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between text-label-sm font-label">
+                    <span class="px-2.5 py-1 rounded-sm bg-light-surface-container-low text-petrol-blue">گزارش عملکرد تیم</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant">Dashboard + PDF</span>
+                  </div>
+                  <button type="button" data-lightbox-src="../../uploads/screenshot-2026-12-24-at-00-31-33-1a3848.png" data-lightbox-title="گزارش عملکرد تیم" class="group relative block w-full overflow-hidden rounded-lg border border-light-outline-variant/60 cursor-pointer">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPy7Yjo1HjQmsEI3DlPWELi7ScxK6P-U4xpLfmWGooC_KTqGamp4ai_FRbcGg_bkHYSRa1aJbfjMA4Il34iuGT4TlpuH7cqZIAnF-EyNN-OXIuW12Su_7Ruxa6nCoSMusliVsln2amND_aYYvoj6bVVhafahTqrpixs_1Vfgp1A2x8apyWqf2NoDLSaHJhz_KZch4R1F9-dprhQgGln2Ll_nsE1xOAsVKyhusdaXuVGqctOtaVGNBgfJMu" alt="پیش‌نمایش گزارش عملکرد تیم" class="w-full h-56 object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]" data-stitch-original-src="90a0283c87d56081===../../uploads/screenshot-2026-12-24-at-00-31-33-1a3848.png">
+                    <span class="absolute bottom-2 left-2 inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-dark-background text-dark-on-surface font-label text-label-sm">
+                      <span class="material-symbols-outlined text-[15px]" aria-hidden="true">zoom_in</span>
+                      <span>مشاهده تصویر بزرگ</span>
+                    </span>
+                  </button>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface font-semibold">گزارش عملکرد تیم</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    کاربرد: پایش پیشرفت اهداف فصلی تیم‌های اجرایی، رضایت اعضا و کنترل انحراف زمانی پروژه‌ها برای مدیران میانی.
+                  </p>
+                </div>
+
+                <div class="grid grid-cols-3 gap-2 rounded-xl bg-light-surface-container-low p-3 border border-light-outline-variant/70 tabular-nums">
+                  <div class="flex flex-col"><span class="font-label text-label-sm text-light-on-surface-variant">پیشرفت تیم کاپا</span><span class="font-title text-title-md font-semibold text-success">۹۴٪</span></div>
+                  <div class="flex flex-col border-r border-light-outline-variant/60 pr-2"><span class="font-label text-label-sm text-light-on-surface-variant">نمره تیم شی</span><span class="font-title text-title-md font-semibold text-petrol-blue">۷۶.۰</span></div>
+                  <div class="flex flex-col border-r border-light-outline-variant/60 pr-2"><span class="font-label text-label-sm text-light-on-surface-variant">تأخیر تیم یوتا</span><span class="font-title text-title-md font-semibold text-light-error">۶۳٪ پیشرفت</span></div>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-light-outline-variant/60">
+                <button type="button" data-open-full-sample="team" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-blue-gray-primary text-light-on-primary hover:bg-petrol-blue transition-colors font-label text-label-md cursor-pointer">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+                  <span>مشاهده نمونه کامل</span>
+                </button>
+                <button type="button" data-open-custom-modal="گزارش عملکرد تیم" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors font-label text-label-md cursor-pointer">
+                  <span>درخواست گزارش اختصاصی</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 4. گزارش ارزیابی فردی کارکنان -->
+            <article data-report-card data-category="indiv" data-file-slot="sample-individual-evaluation.docx" class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md lg:p-gutter-lg saas-elevated-shadow flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="rounded-xl bg-light-surface p-3 border border-light-outline-variant/80 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between text-label-sm font-label">
+                    <span class="px-2.5 py-1 rounded-sm bg-light-surface-container-low text-petrol-blue">گزارش ارزیابی فردی کارکنان</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant">Word + Scorecard</span>
+                  </div>
+                  <button type="button" data-lightbox-src="../../uploads/screenshot-2026-12-24-at-00-31-52-df32e3.png" data-lightbox-title="گزارش ارزیابی فردی کارکنان" class="group relative block w-full overflow-hidden rounded-lg border border-light-outline-variant/60 cursor-pointer">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDTcc6I1qCIrHFDoC1pBR0TGTS4ZalxmueX8KFf7IcwXnCpD1x8IPAQrumurC5JCqpYagskD7O_C9i4-TM_83RAtWSpMxVN8cvObwv3Jp_1GcvxmVICTi5H8XilBTXR9zn-KPG3ZqLTyCoNsKxA2e6wdgAfRN7Gd7zapfsXIedXtquXoDyBPCmtKXIQcc06t1QZtc2MIkIJH1VQCYDzkQCQ8jrpgTz4fZXVugBK4_HFICJoTj6uY_xdd3Y" alt="پیش‌نمایش گزارش ارزیابی فردی کارکنان" class="w-full h-56 object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]" data-stitch-original-src="9729dc143556ebe3===../../uploads/screenshot-2026-12-24-at-00-31-52-df32e3.png">
+                    <span class="absolute bottom-2 left-2 inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-dark-background text-dark-on-surface font-label text-label-sm">
+                      <span class="material-symbols-outlined text-[15px]" aria-hidden="true">zoom_in</span>
+                      <span>مشاهده تصویر بزرگ</span>
+                    </span>
+                  </button>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface font-semibold">گزارش ارزیابی فردی کارکنان</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    کاربرد: کارنامه مستند هر کارمند شامل مقایسه با میانگین دپارتمان و سازمان، ویژه جلسات بازخورد و تصمیم‌گیری ترفیع.
+                  </p>
+                </div>
+
+                <div class="grid grid-cols-3 gap-2 rounded-xl bg-light-surface-container-low p-3 border border-light-outline-variant/70 tabular-nums">
+                  <div class="flex flex-col"><span class="font-label text-label-sm text-light-on-surface-variant">نمره PRS-1001</span><span class="font-title text-title-md font-semibold text-success">۸۳.۴ / ۱۰۰</span></div>
+                  <div class="flex flex-col border-r border-light-outline-variant/60 pr-2"><span class="font-label text-label-sm text-light-on-surface-variant">میانگین واحد</span><span class="font-title text-title-md font-semibold text-petrol-blue">۷۶.۸</span></div>
+                  <div class="flex flex-col border-r border-light-outline-variant/60 pr-2"><span class="font-label text-label-sm text-light-on-surface-variant">وضعیت</span><span class="font-title text-title-md font-semibold text-light-on-surface">مطلوب</span></div>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-light-outline-variant/60">
+                <button type="button" data-open-full-sample="indiv" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-blue-gray-primary text-light-on-primary hover:bg-petrol-blue transition-colors font-label text-label-md cursor-pointer">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+                  <span>مشاهده نمونه کامل</span>
+                </button>
+                <button type="button" data-open-custom-modal="گزارش ارزیابی فردی کارکنان" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors font-label text-label-md cursor-pointer">
+                  <span>درخواست گزارش اختصاصی</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 5. گزارش روند شاخص‌های عملکرد -->
+            <article data-report-card data-category="trend" data-file-slot="sample-performance-trend.pdf" class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md lg:p-gutter-lg saas-elevated-shadow flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="rounded-xl bg-light-surface p-3 border border-light-outline-variant/80 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between text-label-sm font-label">
+                    <span class="px-2.5 py-1 rounded-sm bg-light-surface-container-low text-petrol-blue">گزارش روند شاخص‌های عملکرد</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant">Trend Chart + PDF</span>
+                  </div>
+                  <button type="button" data-lightbox-src="../../uploads/screenshot-2026-12-24-at-00-30-23-c0c749.png" data-lightbox-title="گزارش روند شاخص‌های عملکرد" class="group relative block w-full overflow-hidden rounded-lg border border-light-outline-variant/60 cursor-pointer">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCtQvE8rkRt37eZtD7YHpWGCD0oVZFqyZRi23f9ZhN4Hwi-FTV9FUfp9ANLYBeMCy9XdTTN9yGrL3Kcz_PmTBkqZerDFexnJ0cKPsa17eRVpXJq8QwDYiFdDhMagR8zhMFcRyhlZvJXX1Z6Q3aK5RmScJ0-KE2Fd5TBBzAJUDwmCM8ZXwedqnyBQ_jjoYVNWCeKVHbfEnADjEGbzc2R8F-XNuFrvQWSsz_JwgY5ZfzThOFkAVR6LkRqzU8" alt="پیش‌نمایش گزارش روند شاخص‌های عملکرد" class="w-full h-56 object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]" data-stitch-original-src="44f4fb92c381ee41===../../uploads/screenshot-2026-12-24-at-00-30-23-c0c749.png">
+                    <span class="absolute bottom-2 left-2 inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-dark-background text-dark-on-surface font-label text-label-sm">
+                      <span class="material-symbols-outlined text-[15px]" aria-hidden="true">zoom_in</span>
+                      <span>مشاهده تصویر بزرگ</span>
+                    </span>
+                  </button>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface font-semibold">گزارش روند شاخص‌های عملکرد</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    کاربرد: ردیابی تغییرات عملکرد سازمان در بازه‌های ۱، ۳، ۶ و ۱۲ ماهه و سنجش اثرگذاری برنامه‌های بهبود و آموزش.
+                  </p>
+                </div>
+
+                <div class="grid grid-cols-3 gap-2 rounded-xl bg-light-surface-container-low p-3 border border-light-outline-variant/70 tabular-nums">
+                  <div class="flex flex-col"><span class="font-label text-label-sm text-light-on-surface-variant">نمره ۱ ماهه</span><span class="font-title text-title-md font-semibold text-light-on-surface">۷۳.۸</span></div>
+                  <div class="flex flex-col border-r border-light-outline-variant/60 pr-2"><span class="font-label text-label-sm text-light-on-surface-variant">نمره ۱۲ ماهه</span><span class="font-title text-title-md font-semibold text-petrol-blue">۷۵.۰</span></div>
+                  <div class="flex flex-col border-r border-light-outline-variant/60 pr-2"><span class="font-label text-label-sm text-light-on-surface-variant">رشد دوره</span><span class="font-title text-title-md font-semibold text-success">+۱.۲ واحد</span></div>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-light-outline-variant/60">
+                <button type="button" data-open-full-sample="trend" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-blue-gray-primary text-light-on-primary hover:bg-petrol-blue transition-colors font-label text-label-md cursor-pointer">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+                  <span>مشاهده نمونه کامل</span>
+                </button>
+                <button type="button" data-open-custom-modal="گزارش روند شاخص‌های عملکرد" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors font-label text-label-md cursor-pointer">
+                  <span>درخواست گزارش اختصاصی</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 6. گزارش شاخص‌های حضور و غیاب -->
+            
+
+            <!-- 7. گزارش نقاط قوت و زمینه‌های بهبود -->
+            <article data-report-card data-category="strengths" data-file-slot="sample-strengths-gaps.docx" class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md lg:p-gutter-lg saas-elevated-shadow flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="rounded-xl bg-light-surface p-3 border border-light-outline-variant/80 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between text-label-sm font-label">
+                    <span class="px-2.5 py-1 rounded-sm bg-light-surface-container-low text-petrol-blue">گزارش نقاط قوت و زمینه‌های بهبود</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant">Competency Matrix</span>
+                  </div>
+                  <button type="button" data-lightbox-src="../../uploads/screenshot-2026-12-24-at-00-32-06-ec8b04.png" data-lightbox-title="گزارش نقاط قوت و زمینه‌های بهبود" class="group relative block w-full overflow-hidden rounded-lg border border-light-outline-variant/60 cursor-pointer">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDmP_CsmB6NBbm2hSJL-ctBZfK0oiuYB1DzhQ77fzIOqINkqk8MTjQwPsr4dZFXuOQAvjoSHvjVeerYkqO2lMwvGvJHWgXj34ZuuCneStoKCQh50eHUH5fcv6cVimoYw_My4QE-3A3ngfkgjB1ih6XXhomIksITyff-egFiV-vd0V-86yJiesZEqzqxHjG_A2yf-7qXvEzEvd89KbJf4bxMORe_qYGTxhAI0rsw1HjsEv7fQGKHLnY6s1jo" alt="پیش‌نمایش گزارش نقاط قوت و زمینه‌های بهبود" class="w-full h-56 object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]" data-stitch-original-src="8106e77fa9bcc48f===../../uploads/screenshot-2026-12-24-at-00-32-06-ec8b04.png">
+                    <span class="absolute bottom-2 left-2 inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-dark-background text-dark-on-surface font-label text-label-sm">
+                      <span class="material-symbols-outlined text-[15px]" aria-hidden="true">zoom_in</span>
+                      <span>مشاهده تصویر بزرگ</span>
+                    </span>
+                  </button>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface font-semibold">گزارش نقاط قوت و زمینه‌های بهبود</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    کاربرد: تفکیک دقیق زیرنمره‌های شایستگی کارکنان و استخراج مهارت‌های برجسته در کنار شکاف‌های مهارتی قابل ارتقا.
+                  </p>
+                </div>
+
+                <div class="grid grid-cols-3 gap-2 rounded-xl bg-light-surface-container-low p-3 border border-light-outline-variant/70 tabular-nums">
+                  <div class="flex flex-col"><span class="font-label text-label-sm text-light-on-surface-variant">تحویل به‌موقع</span><span class="font-title text-title-md font-semibold text-success">۹۴ / ۱۰۰</span></div>
+                  <div class="flex flex-col border-r border-light-outline-variant/60 pr-2"><span class="font-label text-label-sm text-light-on-surface-variant">تحقق اهداف</span><span class="font-title text-title-md font-semibold text-petrol-blue">۸۷ / ۱۰۰</span></div>
+                  <div class="flex flex-col border-r border-light-outline-variant/60 pr-2"><span class="font-label text-label-sm text-light-on-surface-variant">کار تیمی</span><span class="font-title text-title-md font-semibold text-light-error">۷۰ / ۱۰۰</span></div>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-light-outline-variant/60">
+                <button type="button" data-open-full-sample="strengths" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-blue-gray-primary text-light-on-primary hover:bg-petrol-blue transition-colors font-label text-label-md cursor-pointer">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+                  <span>مشاهده نمونه کامل</span>
+                </button>
+                <button type="button" data-open-custom-modal="گزارش نقاط قوت و زمینه‌های بهبود" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors font-label text-label-md cursor-pointer">
+                  <span>درخواست گزارش اختصاصی</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 8. گزارش پیشنهادهای توسعه فردی -->
+            <article data-report-card data-category="idp" data-file-slot="sample-idp-recommendations.docx" class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md lg:p-gutter-lg saas-elevated-shadow flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="rounded-xl bg-light-surface p-3 border border-light-outline-variant/80 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between text-label-sm font-label">
+                    <span class="px-2.5 py-1 rounded-sm bg-light-surface-container-low text-petrol-blue">گزارش پیشنهادهای توسعه فردی (IDP)</span>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant">Word Action Plan</span>
+                  </div>
+                  <!-- Word-Style IDP Document Preview -->
+                  <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/70 h-56 p-4 flex flex-col justify-between">
+                    <div class="flex flex-col gap-2">
+                      <div class="flex items-center justify-between border-b border-light-outline-variant/60 pb-2">
+                        <span class="font-title text-title-md font-semibold text-petrol-blue">برنامه پیشنهادی توسعه فردی (IDP)</span>
+                        <span class="font-mono text-mono-sm text-light-on-surface-variant">PRS-1001</span>
+                      </div>
+                      <p class="font-body text-body-sm text-light-on-surface leading-relaxed">
+                        «عملکرد در محدوده مطلوب است؛ توسعه مهارت با آموزش هدفمند در «کار تیمی» می‌تواند نمره کل کارمند را از ۸۳.۴ بالاتر ببرد و آمادگی سرپرستی را تکمیل کند.»
+                      </p>
+                      <div class="flex flex-wrap gap-1.5 pt-1">
+                        <span class="px-2 py-0.5 rounded-sm bg-light-surface-container-low font-label text-label-sm text-petrol-blue">کارگاه هم‌افزایی تیمی</span>
+                        <span class="px-2 py-0.5 rounded-sm bg-light-surface-container-low font-label text-label-sm text-petrol-blue">ارزیابی مجدد ۹۰ روزه</span>
+                      </div>
+                    </div>
+                    <div class="flex justify-end">
+                      <button type="button" data-lightbox-src="../../uploads/screenshot-2026-12-24-at-00-32-06-ec8b04.png" data-lightbox-title="گزارش پیشنهادهای توسعه فردی (IDP)" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-light-surface-container-low text-petrol-blue font-label text-label-sm cursor-pointer">
+                        <span class="material-symbols-outlined text-[15px]" aria-hidden="true">zoom_in</span>
+                        <span>مشاهده تصویر کامل</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface font-semibold">گزارش پیشنهادهای توسعه فردی</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    کاربرد: تدوین برنامه آموزشی اختصاصی برای هر کارمند بر اساس نقاط ضعف واقعی او و پایش رشد نمره در فصل بعد.
+                  </p>
+                </div>
+
+                <div class="grid grid-cols-3 gap-2 rounded-xl bg-light-surface-container-low p-3 border border-light-outline-variant/70 tabular-nums">
+                  <div class="flex flex-col"><span class="font-label text-label-sm text-light-on-surface-variant">نمره فعلی</span><span class="font-title text-title-md font-semibold text-petrol-blue">۸۳.۴</span></div>
+                  <div class="flex flex-col border-r border-light-outline-variant/60 pr-2"><span class="font-label text-label-sm text-light-on-surface-variant">محور تمرکز</span><span class="font-title text-title-md font-semibold text-light-error">کار تیمی</span></div>
+                  <div class="flex flex-col border-r border-light-outline-variant/60 pr-2"><span class="font-label text-label-sm text-light-on-surface-variant">افق بازبینی</span><span class="font-title text-title-md font-semibold text-success">۳ ماهه</span></div>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-light-outline-variant/60">
+                <button type="button" data-open-full-sample="idp" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-blue-gray-primary text-light-on-primary hover:bg-petrol-blue transition-colors font-label text-label-md cursor-pointer">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+                  <span>مشاهده نمونه کامل</span>
+                </button>
+                <button type="button" data-open-custom-modal="گزارش پیشنهادهای توسعه فردی" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors font-label text-label-md cursor-pointer">
+                  <span>درخواست گزارش اختصاصی</span>
+                </button>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Custom Report CTA Band -->
+      <section id="custom-report-cta" class="relative overflow-hidden saas-cta-gradient text-dark-on-surface py-section-sm lg:py-section-lg">
+        <div class="max-w-5xl mx-auto px-gutter-md lg:px-gutter-lg text-center flex flex-col items-center gap-gutter-md">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-md lg:text-headline-lg text-dark-on-surface font-bold text-balance">
+            نیاز به گزارش اختصاصی متناسب با شاخص‌های سازمان خود دارید؟
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface max-w-2xl text-pretty">
+            ساختار خروجی‌های مدیریار به‌صورت کامل با فرمت گزارش‌های Word  سازمان شما منطبق می‌شود. نمونه گزارش اختصاصی خود را سفارش دهید.
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-gutter-sm pt-2">
+            <button type="button" data-open-custom-modal="گزارش اختصاصی سازمانی" class="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-light-surface-container-lowest text-petrol-blue hover:bg-light-surface-container-low transition-colors font-label text-label-lg font-semibold cursor-pointer">
+              <span>درخواست گزارش اختصاصی</span>
+            </button>
+            <a href="../product-intro/ProductIntro.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-dark-background/40 text-dark-on-surface border border-dark-outline-variant/60 hover:bg-dark-background/60 transition-colors font-label text-label-lg">
+              <span>آشنایی با تمام قابلیت‌های سامانه</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer id="footer-contact" class="saas-footer-gradient text-dark-on-surface border-t border-dark-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-section-sm grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAVdPRKnBTQ1UFwAmYX06TbmpdtkIupHyep96QkcWZaQsiQ_U0709uM0Q0xs5V9KtSnSxnjzsF-J0JtHlvvF3aaKnJiLcLHpZ3Izbca27YiDI1d1ShJ49EfXBcaHahoa4y02KzChk3xNQm5bH0UAGskUE_eRB5AmWn7x1mnA5jXIJa9Lm3iol4buEgl7ldxGp5kywNxiA5so-9Q8FnGszk6tcyjx8kAtUTnlU06gEvPa9OlVjecCTHcVRZOekk8nuGdsyPe" alt="لوگو تیم صفر و یک" class="h-14 w-auto object-contain shrink-0" data-stitch-original-src="15667c814a990df0===../../images/zero_one_logo_transparent.png">
+            <div class="flex flex-col">
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface font-semibold">مدیریار</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">محصولی از تیم صفر و یک</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 rounded-lg bg-dark-background/40 border border-dark-outline-variant/50 px-3.5 py-2.5">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDmSO15ADV_az0hofxusMSIqb9V6wQocV-vnIvKwk9m5SLiZelzS28M-HH6AW9F_dcb_gZf-H4-BS4326VZ8hvKAvLdWYnLii5qhr4NdqgEczdroqiH5YfxkAjovmmA4gJxAMY6C17LkNqeNr8Ht7TZ90YC-a5AsHSNve4jkXx_KHoy4rul234KB8BC0-R5AUQ6eds0dTdR9F4_8cfPVQfLk4FwQjH6i8aLvbYMCIcByMDPeUchp2VLR-kq4Q" alt="لوگو شتاب‌دهنده فخرا" class="w-9 h-9 rounded-full object-contain shrink-0" data-stitch-original-src="47f1e5b7ff56feeb===../../images/fakhra_logo_round.png">
+            <div class="flex flex-col">
+              <span class="font-label text-label-sm text-dark-on-surface-variant">تحت حمایت شتاب‌دهنده فخرا</span>
+              
+            </div>
+          </div>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <h4 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface font-semibold">دسترسی سریع</h4>
+          <ul class="grid grid-cols-2 gap-gutter-xs text-body-sm text-dark-on-surface-variant">
+            <li><a href="../home/Home.html" class="hover:text-dark-on-surface transition-colors">صفحه اصلی</a></li>
+            <li><a href="../product-intro/ProductIntro.html" class="hover:text-dark-on-surface transition-colors">معرفی سامانه</a></li>
+            <li><a href="#reports-library" class="hover:text-dark-on-surface transition-colors">نمونه گزارش‌ها</a></li>
+            <li><a href="#custom-report-cta" class="hover:text-dark-on-surface transition-colors">گزارش اختصاصی</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <h4 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface font-semibold">اطلاعات تماس و شبکه‌های اجتماعی</h4>
+          <div class="flex flex-col gap-gutter-xs text-body-sm text-dark-on-surface-variant">
+            <span>تلفن مشاوره سازمانی: ۰۲۱-۸۸۰۰۱۲۳۴</span>
+            <span>ایمیل: info@modiryar.ai</span>
+            <span>نشانی: تهران، بزرگراه شهید همت، برج فناوری</span>
+          </div>
+          <div class="flex items-center gap-2 pt-2">
+            <a href="#footer-contact" aria-label="لینکدین مدیریار" class="px-3 py-1.5 rounded-md bg-blue-gray-primary/50 hover:bg-blue-gray-primary text-dark-on-surface font-label text-label-sm transition-colors">LinkedIn</a>
+            <a href="#footer-contact" aria-label="تلگرام مدیریار" class="px-3 py-1.5 rounded-md bg-blue-gray-primary/50 hover:bg-blue-gray-primary text-dark-on-surface font-label text-label-sm transition-colors">Telegram</a>
+            <a href="#footer-contact" aria-label="اینستاگرام مدیریار" class="px-3 py-1.5 rounded-md bg-blue-gray-primary/50 hover:bg-blue-gray-primary text-dark-on-surface font-label text-label-sm transition-colors">Instagram</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-dark-outline-variant/60 py-gutter-md px-gutter-md lg:px-gutter-lg">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-body-sm text-dark-on-surface-variant">
+          <span>© ۱۴۰۵ مدیریار — تمامی حقوق مادی و معنوی این پروژه متعلق به تیم صفر و یک است.</span>
+          <span class="font-mono text-mono-sm">v1.4 Enterprise UI</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Lightbox Image Modal -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 bg-dark-background/80 backdrop-blur-sm flex items-center justify-center p-4" hidden>
+    <div class="max-w-6xl w-full bg-light-surface-container-lowest rounded-2xl p-4 flex flex-col gap-3 saas-elevated-shadow">
+      <div class="flex items-center justify-between">
+        <span id="lightbox-title" class="font-title text-title-md text-light-on-surface font-semibold">پیش‌نمایش گزارش جامع عملکرد سازمان</span>
+        <button id="close-lightbox-btn" type="button" aria-label="بستن پیش‌نمایش" class="w-9 h-9 rounded-lg bg-light-surface-container-low text-light-on-surface flex items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <img id="lightbox-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBeKF_4toZMRF9u9lUFYZ8fGdnPaptO0poIYzfRuHR5igfGOl_Y2ymWPEh-oKun0avr9pZAnqJTj8T8yUY_J5vBBrJTCVvfMRn-EGxoP8MQy1IVFr1H2tIUqTlXMQdv_xuLjzosfYZn7YSI5AO0_JLE1XjvjP9bo1bsjxUl9A4LAGoPgT8fA9LZEVeeC5HsD4zUerCQrVoSjdyZtKif1ZFiOSoUyxIBNFBnyERINNyG2fYxUBPSJhmFw5A" alt="تصویر بزرگ شده گزارش مدیریار" class="w-full max-h-[80vh] object-contain rounded-xl border border-light-outline-variant" data-stitch-original-src="b1c415c53d84531c===../../uploads/screenshot-2026-12-24-at-00-28-27-170d3b.png">
+    </div>
+  </div>
+
+  <!-- Full Sample Executive Document Modal (Ready for future Word/PDF attachment slot) -->
+  <div id="full-sample-modal" class="fixed inset-0 z-50 bg-dark-background/75 backdrop-blur-sm flex items-center justify-center p-4" hidden>
+    <div class="max-w-4xl w-full max-h-[90vh] overflow-y-auto bg-light-surface-container-lowest rounded-2xl p-gutter-lg border border-light-outline-variant saas-elevated-shadow flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+        <div class="flex flex-col gap-0.5">
+          <span id="sample-modal-badge" class="font-label text-label-sm text-petrol-blue">پیش‌نمایش کامل سند مدیریتی</span>
+          <h3 id="sample-modal-title" class="font-title text-title-lg text-light-on-surface font-semibold">گزارش جامع عملکرد سازمان</h3>
+        </div>
+        <button type="button" data-close-modal="full-sample-modal" aria-label="بستن" class="w-9 h-9 rounded-lg bg-light-surface-container-low text-light-on-surface flex items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Word-like Executive Narrative -->
+      <div class="rounded-xl bg-light-surface p-gutter-md border border-light-outline-variant flex flex-col gap-2">
+        <div class="flex items-center justify-between">
+          <span class="font-title text-title-md font-semibold text-petrol-blue">خلاصه مدیریتی (قالب سند Word)</span>
+          <span id="sample-modal-file-slot" class="font-mono text-mono-sm text-light-on-surface-variant">sample-org-performance.docx / .pdf</span>
+        </div>
+        <p id="sample-modal-summary" class="font-body text-body-md text-light-on-surface leading-relaxed">در بازه ۱۲ ماهه، میانگین نمره عملکرد ۲۳۲ پرسنل سازمان برابر ۷۵.۰ از ۱۰۰ است. ۶۵ نفر بر اساس شاخص آمادگی در وضعیت «آماده ترفیع» قرار دارند، رضایت شغلی ۷۳٪ و تعادل کار و زندگی ۶۸٪ ثبت شده است.</p>
+      </div>
+
+      <!-- Key Visual Preview -->
+      <img id="sample-modal-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBeKF_4toZMRF9u9lUFYZ8fGdnPaptO0poIYzfRuHR5igfGOl_Y2ymWPEh-oKun0avr9pZAnqJTj8T8yUY_J5vBBrJTCVvfMRn-EGxoP8MQy1IVFr1H2tIUqTlXMQdv_xuLjzosfYZn7YSI5AO0_JLE1XjvjP9bo1bsjxUl9A4LAGoPgT8fA9LZEVeeC5HsD4zUerCQrVoSjdyZtKif1ZFiOSoUyxIBNFBnyERINNyG2fYxUBPSJhmFw5A" alt="نمونه تصویر کامل گزارش" class="w-full h-auto rounded-xl border border-light-outline-variant" data-stitch-original-src="b1c415c53d84531c===../../uploads/screenshot-2026-12-24-at-00-28-27-170d3b.png">
+
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-light-outline-variant">
+        <span class="font-body text-body-sm text-light-on-surface-variant">نسخه نمایشی — آماده جایگزینی با فایل واقعی Word یا PDF</span>
+        <button type="button" id="sample-modal-custom-btn" class="px-4 py-2 rounded-md bg-blue-gray-primary text-light-on-primary hover:bg-petrol-blue font-label text-label-md cursor-pointer" data-open-custom-modal="گزارش جامع عملکرد سازمان">
+          درخواست گزارش اختصاصی مشابه
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Report Request Modal -->
+  <div id="custom-report-modal" hidden class="fixed inset-0 z-50 bg-dark-background/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="max-w-lg w-full bg-light-surface-container-lowest rounded-2xl p-gutter-lg border border-light-outline-variant saas-elevated-shadow flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h3 class="font-title text-title-lg text-light-on-surface font-semibold">درخواست گزارش اختصاصی</h3>
+        <button type="button" data-close-modal="custom-report-modal" aria-label="بستن" class="w-9 h-9 rounded-lg bg-light-surface-container-low text-light-on-surface flex items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p class="font-body text-body-md text-light-on-surface-variant">
+        مشخصات سازمان و نوع گزارش مورد نظر خود را ثبت کنید تا نمونه خروجی اختصاصی بر اساس شاخص‌های شما آماده شود.
+      </p>
+      <form class="flex flex-col gap-3" onsubmit="event.preventDefault(); this.querySelector(&#39;[data-form-msg]&#39;).hidden=false;">
+        <input id="custom-report-type-input" type="text" required placeholder="نوع گزارش درخواستی" class="w-full rounded-lg border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md">
+        <input type="text" required placeholder="نام و نام خانوادگی مدیر" class="w-full rounded-lg border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md">
+        <input type="tel" required placeholder="شماره تماس یا ایمیل سازمانی" class="w-full rounded-lg border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md">
+        <button type="submit" class="w-full py-2.5 rounded-md bg-blue-gray-primary text-light-on-primary hover:bg-petrol-blue font-label text-label-lg cursor-pointer">ثبت درخواست گزارش اختصاصی</button>
+        <p data-form-msg hidden class="font-body text-body-sm text-success text-center">درخواست شما ثبت شد؛ تیم ما برای دریافت ساختار شاخص‌ها با شما تماس می‌گیرد.</p>
+      </form>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="b1c415c53d84531c===../../uploads/screenshot-2026-12-24-at-00-28-27-170d3b.png|||010f3366739bf272===../../uploads/screenshot-2026-12-24-at-00-31-09-239142.png|||90a0283c87d56081===../../uploads/screenshot-2026-12-24-at-00-31-33-1a3848.png|||9729dc143556ebe3===../../uploads/screenshot-2026-12-24-at-00-31-52-df32e3.png|||44f4fb92c381ee41===../../uploads/screenshot-2026-12-24-at-00-30-23-c0c749.png|||9729dc143556ebe3===../../uploads/screenshot-2026-12-24-at-00-31-52-df32e3.png|||8106e77fa9bcc48f===../../uploads/screenshot-2026-12-24-at-00-32-06-ec8b04.png|||8106e77fa9bcc48f===../../uploads/screenshot-2026-12-24-at-00-32-06-ec8b04.png">
+    (function () {
+      // Mobile menu
+      var menuToggle = document.getElementById('mobile-menu-toggle');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (menuToggle && mobileMenu) {
+        menuToggle.addEventListener('click', function () {
+          var isHidden = mobileMenu.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenu.removeAttribute('hidden');
+            menuToggle.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileMenu.setAttribute('hidden', '');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      // Category Filter
+      var filterBtns = document.querySelectorAll('.filter-btn');
+      var cards = document.querySelectorAll('[data-report-card]');
+      var visibleCount = document.getElementById('visible-count');
+      var toPersianDigits = function (num) {
+        return String(num).replace(/\d/g, function (d) { return '۰۱۲۳۴۵۶۷۸۹'[d]; });
+      };
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var cat = btn.getAttribute('data-filter');
+          filterBtns.forEach(function (b) {
+            b.classList.remove('bg-blue-gray-primary', 'text-light-on-primary');
+            b.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant');
+          });
+          btn.classList.add('bg-blue-gray-primary', 'text-light-on-primary');
+          btn.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant');
+
+          var count = 0;
+          cards.forEach(function (card) {
+            var match = cat === 'all' || card.getAttribute('data-category') === cat;
+            if (match) {
+              card.removeAttribute('hidden');
+              count++;
+            } else {
+              card.setAttribute('hidden', '');
+            }
+          });
+          if (visibleCount) {
+            visibleCount.textContent = 'نمایش ' + toPersianDigits(count) + ' گزارش';
+          }
+        });
+      });
+
+      // Full Sample Modal Data (Clean abstraction for future real Word/PDF URLs)
+      var sampleDocs = {
+        org: {
+          title: 'گزارش جامع عملکرد سازمان',
+          slot: 'sample-org-performance.docx / .pdf',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrBeKF_4toZMRF9u9lUFYZ8fGdnPaptO0poIYzfRuHR5igfGOl_Y2ymWPEh-oKun0avr9pZAnqJTj8T8yUY_J5vBBrJTCVvfMRn-EGxoP8MQy1IVFr1H2tIUqTlXMQdv_xuLjzosfYZn7YSI5AO0_JLE1XjvjP9bo1bsjxUl9A4LAGoPgT8fA9LZEVeeC5HsD4zUerCQrVoSjdyZtKif1ZFiOSoUyxIBNFBnyERINNyG2fYxUBPSJhmFw5A',
+          summary: 'در بازه ۱۲ ماهه، میانگین نمره عملکرد ۲۳۲ پرسنل سازمان برابر ۷۵.۰ از ۱۰۰ است. ۶۵ نفر بر اساس شاخص آمادگی در وضعیت «آماده ترفیع» قرار دارند، رضایت شغلی ۷۳٪ و تعادل کار و زندگی ۶۸٪ ثبت شده است.'
+        },
+        dept: {
+          title: 'گزارش تحلیلی دپارتمان',
+          slot: 'sample-department-analysis.xlsx / .pdf',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDmqRpLO-Nlq6-PMspr0ho6ysZm-Fr1SoLW41e1ocw4F9tCBXgjVzd56cYnUsy4Q5ZSmDskWLKS19F2Y_1jgvBbkB7JsV9mZsQ4LbU1pHEZT3Q_28sV1LPrByTrhzbRQpXCxcgCqaO23LDNnPBYA8q5rj8D37JHsBYYr7nZvgiPLh7g4Lu3iWb6yhVE-gKIL_735I0I6f01oBJeTZahc-0orbgAOUf_2lRRbOaR0lvQ2xnGF9XxOoijqlmJ',
+          summary: 'مقایسه ۸ دپارتمان سازمان نشان می‌دهد واحد فروش با امتیاز ۷۶.۸ و رضایت ۷۹٪ در رتبه اول قرار دارد. واحدهای منابع انسانی (۷۵.۸) و پشتیبانی مشتری (۷۵.۶) در رتبه‌های دوم و سوم هستند.'
+        },
+        team: {
+          title: 'گزارش عملکرد تیم',
+          slot: 'sample-team-performance.pdf',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDPy7Yjo1HjQmsEI3DlPWELi7ScxK6P-U4xpLfmWGooC_KTqGamp4ai_FRbcGg_bkHYSRa1aJbfjMA4Il34iuGT4TlpuH7cqZIAnF-EyNN-OXIuW12Su_7Ruxa6nCoSMusliVsln2amND_aYYvoj6bVVhafahTqrpixs_1Vfgp1A2x8apyWqf2NoDLSaHJhz_KZch4R1F9-dprhQgGln2Ll_nsE1xOAsVKyhusdaXuVGqctOtaVGNBgfJMu',
+          summary: 'تیم کاپا با پیشرفت ۹۴٪ اهداف فصلی و نمره اعضا ۷۷ در رتبه اول تیم‌ها قرار دارد. تیم‌های یوتا و آلفا با برچسب «تأخیر جزئی» نیازمند بازبینی زمان‌بندی هستند.'
+        },
+        indiv: {
+          title: 'گزارش ارزیابی فردی کارکنان',
+          slot: 'sample-individual-evaluation.docx',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDTcc6I1qCIrHFDoC1pBR0TGTS4ZalxmueX8KFf7IcwXnCpD1x8IPAQrumurC5JCqpYagskD7O_C9i4-TM_83RAtWSpMxVN8cvObwv3Jp_1GcvxmVICTi5H8XilBTXR9zn-KPG3ZqLTyCoNsKxA2e6wdgAfRN7Gd7zapfsXIedXtquXoDyBPCmtKXIQcc06t1QZtc2MIkIJH1VQCYDzkQCQ8jrpgTz4fZXVugBK4_HFICJoTj6uY_xdd3Y',
+          summary: 'کارنامه فردی محمد احمدی (کد PRS-1001، دپارتمان فروش): نمره کل ۸۳.۴ از ۱۰۰ (وضعیت مطلوب)، بالاتر از میانگین دپارتمان و سازمان، با ۶ ساعت تأخیر، ۴ روز مرخصی و ۲۳.۷ ساعت اضافه‌کاری.'
+        },
+        trend: {
+          title: 'گزارش روند شاخص‌های عملکرد',
+          slot: 'sample-performance-trend.pdf',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrCtQvE8rkRt37eZtD7YHpWGCD0oVZFqyZRi23f9ZhN4Hwi-FTV9FUfp9ANLYBeMCy9XdTTN9yGrL3Kcz_PmTBkqZerDFexnJ0cKPsa17eRVpXJq8QwDYiFdDhMagR8zhMFcRyhlZvJXX1Z6Q3aK5RmScJ0-KE2Fd5TBBzAJUDwmCM8ZXwedqnyBQ_jjoYVNWCeKVHbfEnADjEGbzc2R8F-XNuFrvQWSsz_JwgY5ZfzThOFkAVR6LkRqzU8',
+          summary: 'روند میانگین نمره عملکرد کل سازمان از ۷۳.۸ در بازه ۱ ماهه به ۷۴.۳ (۳ ماهه)، ۷۴.۷ (۶ ماهه) و ۷۵.۰ در بازه ۱۲ ماهه رشد پیوسته داشته و ۸۵٪ پرسنل در سطح عالی و خوب قرار گرفته‌اند.'
+        },
+        attendance: {
+          title: 'گزارش شاخص‌های حضور و غیاب',
+          slot: 'sample-attendance-discipline.xlsx',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDTcc6I1qCIrHFDoC1pBR0TGTS4ZalxmueX8KFf7IcwXnCpD1x8IPAQrumurC5JCqpYagskD7O_C9i4-TM_83RAtWSpMxVN8cvObwv3Jp_1GcvxmVICTi5H8XilBTXR9zn-KPG3ZqLTyCoNsKxA2e6wdgAfRN7Gd7zapfsXIedXtquXoDyBPCmtKXIQcc06t1QZtc2MIkIJH1VQCYDzkQCQ8jrpgTz4fZXVugBK4_HFICJoTj6uY_xdd3Y',
+          summary: 'میانگین تأخیر کل سازمان ۷.۶ ساعت در دوره است. بیشترین تأخیر در دپارتمان تحقیق و توسعه (۸.۶۱ ساعت) و بیشترین اضافه‌کاری در دپارتمان عملیات (۲۴.۳ ساعت) ثبت شده است.'
+        },
+        strengths: {
+          title: 'گزارش نقاط قوت و زمینه‌های بهبود',
+          slot: 'sample-strengths-gaps.docx',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDmP_CsmB6NBbm2hSJL-ctBZfK0oiuYB1DzhQ77fzIOqINkqk8MTjQwPsr4dZFXuOQAvjoSHvjVeerYkqO2lMwvGvJHWgXj34ZuuCneStoKCQh50eHUH5fcv6cVimoYw_My4QE-3A3ngfkgjB1ih6XXhomIksITyff-egFiV-vd0V-86yJiesZEqzqxHjG_A2yf-7qXvEzEvd89KbJf4bxMORe_qYGTxhAI0rsw1HjsEv7fQGKHLnY6s1jo',
+          summary: 'در تفکیک زیرنمره‌های شایستگی، «تحویل به‌موقع» با نمره ۹۴، «تحقق اهداف» با نمره ۸۷ و «کیفیت خروجی» با نمره ۸۴ نقاط قوت برجسته و «کار تیمی» با نمره ۷۰ زمینه قابل توسعه است.'
+        },
+        idp: {
+          title: 'گزارش پیشنهادهای توسعه فردی (IDP)',
+          slot: 'sample-idp-recommendations.docx',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDmP_CsmB6NBbm2hSJL-ctBZfK0oiuYB1DzhQ77fzIOqINkqk8MTjQwPsr4dZFXuOQAvjoSHvjVeerYkqO2lMwvGvJHWgXj34ZuuCneStoKCQh50eHUH5fcv6cVimoYw_My4QE-3A3ngfkgjB1ih6XXhomIksITyff-egFiV-vd0V-86yJiesZEqzqxHjG_A2yf-7qXvEzEvd89KbJf4bxMORe_qYGTxhAI0rsw1HjsEv7fQGKHLnY6s1jo',
+          summary: 'بر اساس تحلیل شکاف مهارتی، شرکت در کارگاه هدفمند «کار تیمی و هم‌افزایی» طی ۹۰ روز آینده برای عبور از نمره ۸۳.۴ و آماده‌سازی برای نقش‌های سرپرستی پیشنهاد می‌شود.'
+        }
+      };
+
+      var fullModal = document.getElementById('full-sample-modal');
+      var sampleTitle = document.getElementById('sample-modal-title');
+      var sampleSlot = document.getElementById('sample-modal-file-slot');
+      var sampleSummary = document.getElementById('sample-modal-summary');
+      var sampleImg = document.getElementById('sample-modal-img');
+      var sampleCustomBtn = document.getElementById('sample-modal-custom-btn');
+
+      document.querySelectorAll('[data-open-full-sample]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-open-full-sample');
+          var doc = sampleDocs[key];
+          if (!doc || !fullModal) return;
+          sampleTitle.textContent = doc.title;
+          sampleSlot.textContent = doc.slot;
+          sampleSummary.textContent = doc.summary;
+          sampleImg.src = doc.img;
+          sampleCustomBtn.setAttribute('data-open-custom-modal', doc.title);
+          fullModal.removeAttribute('hidden');
+        });
+      });
+
+      // Custom Report Request Modal
+      var customModal = document.getElementById('custom-report-modal');
+      var customTypeInput = document.getElementById('custom-report-type-input');
+      document.addEventListener('click', function (e) {
+        var trigger = e.target.closest('[data-open-custom-modal]');
+        if (trigger && customModal) {
+          if (fullModal) fullModal.setAttribute('hidden', '');
+          if (customTypeInput) customTypeInput.value = trigger.getAttribute('data-open-custom-modal') || '';
+          customModal.removeAttribute('hidden');
+        }
+      });
+
+      // Lightbox
+      var lightboxModal = document.getElementById('lightbox-modal');
+      var lightboxImg = document.getElementById('lightbox-img');
+      var lightboxTitle = document.getElementById('lightbox-title');
+      var closeLightboxBtn = document.getElementById('close-lightbox-btn');
+      document.querySelectorAll('[data-lightbox-src]').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          lightboxImg.src = trigger.getAttribute('data-lightbox-src');
+          lightboxTitle.textContent = trigger.getAttribute('data-lightbox-title') || 'پیش‌نمایش گزارش';
+          lightboxModal.removeAttribute('hidden');
+        });
+      });
+      if (closeLightboxBtn && lightboxModal) {
+        closeLightboxBtn.addEventListener('click', function () { lightboxModal.setAttribute('hidden', ''); });
+        lightboxModal.addEventListener('click', function (e) { if (e.target === lightboxModal) lightboxModal.setAttribute('hidden', ''); });
+      }
+
+      // Close modals
+      document.querySelectorAll('[data-close-modal]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var m = document.getElementById(btn.getAttribute('data-close-modal'));
+          if (m) m.setAttribute('hidden', '');
+        });
+      });
+      [fullModal, customModal].forEach(function (m) {
+        if (m) {
+          m.addEventListener('click', function (e) {
+            if (e.target === m) m.setAttribute('hidden', '');
+          });
+        }
+      });
+    })();
+  </script>
+
+
+<iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe></body></html>
